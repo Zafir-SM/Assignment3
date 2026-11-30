@@ -1,11 +1,92 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
-</html>
+<!-- Public home splash page-->
+<%- include('partials/header') %>
+
+<section class="bg-dark text-white py-5 border-bottom border-secondary">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="badge bg-info text-dark fw-semibold mb-3 px-3 py-2">
+          ONLINE FITNESS DIRECTORY
+        </span>
+        <h1 class="display-4 fw-bold mb-3">
+          Structured Training, Cataloged in One Place.
+        </h1>
+        <p class="lead text-light opacity-75 mb-4">
+          Browse verified strength and conditioning movements, review target volume, and manage custom programming entries in real time.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="/exercises" class="btn btn-info btn-lg fw-semibold text-dark px-4">
+            <i class="bi bi-collection me-2"></i>Browse Directory
+          </a>
+          <a href="/exercises/add" class="btn btn-outline-light btn-lg px-4">
+            <i class="bi bi-plus-circle me-2"></i>Submit Exercise
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card bg-secondary bg-opacity-10 border-secondary text-white shadow-lg">
+          <div class="card-body p-4">
+            <h5 class="card-title text-info mb-3">
+              <i class="bi bi-database-check me-2"></i>Directory Capabilities
+            </h5>
+            <ul class="list-unstyled mb-0 d-grid gap-3">
+              <li class="d-flex align-items-start">
+                <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                <div>
+                  <strong>Public Movement Catalog:</strong> View target muscle groups, equipment requirements, and rep schemes.
+                </div>
+              </li>
+              <li class="d-flex align-items-start">
+                <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                <div>
+                  <strong>Instant Programming Updates:</strong> Add new exercises, adjust sets/reps, or remove outdated entries.
+                </div>
+              </li>
+              <li class="d-flex align-items-start">
+                <i class="bi bi-check-circle-fill text-info me-2 mt-1"></i>
+                <div>
+                  <strong>Keep New Excesices Throughout Sessions</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="row g-4 text-center">
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-3">
+        <div class="card-body">
+          <i class="bi bi-lightning-charge fs-1 text-info mb-2"></i>
+          <h5 class="fw-bold">Push / Pull / Legs</h5>
+          <p class="text-muted small mb-0">Organize compound and isolation movements by target muscle group.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-3">
+        <div class="card-body">
+          <i class="bi bi-sliders fs-1 text-info mb-2"></i>
+          <h5 class="fw-bold">Volume Tracking</h5>
+          <p class="text-muted small mb-0">Standardize target sets, rep ranges, and execution cues across every entry.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm p-3">
+        <div class="card-body">
+          <i class="bi bi-shield-check fs-1 text-info mb-2"></i>
+          <h5 class="fw-bold">Full CRUD Control</h5>
+          <p class="text-muted small mb-0">Create, inspect, edit, and safely remove records with built-in confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
