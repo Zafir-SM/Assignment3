@@ -1,4 +1,4 @@
-//Mongoose schema for workout directory entries
+//git add .Mongoose schema for workout directory entries
 const mongoose = require('mongoose');
 
 const exerciseSchema = new mongoose.Schema({
